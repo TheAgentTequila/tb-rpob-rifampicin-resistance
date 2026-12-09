@@ -1,0 +1,11 @@
+{
+  "name": "rpob-report-generator",
+  "private": true,
+  "description": "Regenerates report_rpoB_rifampicin_resistance.docx from the output/ figures.",
+  "scripts": {
+    "build": "node generate_report_docx.js"
+  },
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}

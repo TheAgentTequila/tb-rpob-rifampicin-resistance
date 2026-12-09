@@ -1,0 +1,1020 @@
+=== PZ135676.1 | PZ135676.1 Mycobacterium tuberculosis isolate 31 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 804.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 0
+RRDR covered: True
+RRDR mutations: none
+Known resistance mutations: none
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135675.1 | PZ135675.1 Mycobacterium tuberculosis isolate 30 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135674.1 | PZ135674.1 Mycobacterium tuberculosis isolate 29 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: L511P
+Known resistance mutations: L511P
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCCGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135673.1 | PZ135673.1 Mycobacterium tuberculosis isolate 28 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: H526Y
+Known resistance mutations: H526Y
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||.|||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCTACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135672.1 | PZ135672.1 Mycobacterium tuberculosis isolate 27 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135671.1 | PZ135671.1 Mycobacterium tuberculosis isolate 26 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 804.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 0
+RRDR covered: True
+RRDR mutations: none
+Known resistance mutations: none
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135670.1 | PZ135670.1 Mycobacterium tuberculosis isolate 25 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135669.1 | PZ135669.1 Mycobacterium tuberculosis isolate 24 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135668.1 | PZ135668.1 Mycobacterium tuberculosis isolate 23 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: L533P
+Known resistance mutations: L533P
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||.|||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCCGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135667.1 | PZ135667.1 Mycobacterium tuberculosis isolate 22 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 798.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 2
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 |||||||||||||||||||||||.||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAAGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135666.1 | PZ135666.1 Mycobacterium tuberculosis isolate 21 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135665.1 | PZ135665.1 Mycobacterium tuberculosis isolate 20 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: Q513K
+Known resistance mutations: Q513K
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 |||||||||||||||||||||||||||||||||||||||||||||.||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCAAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135664.1 | PZ135664.1 Mycobacterium tuberculosis isolate 19 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135663.1 | PZ135663.1 Mycobacterium tuberculosis isolate 18 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 795.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 3
+RRDR covered: True
+RRDR mutations: L511R, H526S
+Known resistance mutations: H526S
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCGGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||..||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCTCCAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135662.1 | PZ135662.1 Mycobacterium tuberculosis isolate 17 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: H526Y
+Known resistance mutations: H526Y
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||.|||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCTACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135661.1 | PZ135661.1 Mycobacterium tuberculosis isolate 16 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135660.1 | PZ135660.1 Mycobacterium tuberculosis isolate 15 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135659.1 | PZ135659.1 Mycobacterium tuberculosis isolate 14 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 804.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 0
+RRDR covered: True
+RRDR mutations: none
+Known resistance mutations: none
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135658.1 | PZ135658.1 Mycobacterium tuberculosis isolate 13 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: H526L
+Known resistance mutations: H526L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 |||||||||||||||||||||||||.||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCTCAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135657.1 | PZ135657.1 Mycobacterium tuberculosis isolate 12 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135656.1 | PZ135656.1 Mycobacterium tuberculosis isolate 11 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 795.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 3
+RRDR covered: True
+RRDR mutations: L533P
+Known resistance mutations: L533P
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||.|||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCCGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 |||||||||||||||||||||||||||||||||||||||||||||||||..|||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTACCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135655.1 | PZ135655.1 Mycobacterium tuberculosis isolate 10 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135654.1 | PZ135654.1 Mycobacterium tuberculosis isolate 9 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: Q513P
+Known resistance mutations: none
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||.|||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCCATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135653.1 | PZ135653.1 Mycobacterium tuberculosis isolate 8 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 804.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 0
+RRDR covered: True
+RRDR mutations: none
+Known resistance mutations: none
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135652.1 | PZ135652.1 Mycobacterium tuberculosis isolate 7 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: H526L
+Known resistance mutations: H526L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 |||||||||||||||||||||||||.||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCTCAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135651.1 | PZ135651.1 Mycobacterium tuberculosis isolate 6 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135650.1 | PZ135650.1 Mycobacterium tuberculosis isolate 5 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531W
+Known resistance mutations: S531W
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTGGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135649.1 | PZ135649.1 Mycobacterium tuberculosis isolate 4 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 798.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 2
+RRDR covered: True
+RRDR mutations: H526G
+Known resistance mutations: none
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||..||||||||||||||||||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCGGCAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135648.1 | PZ135648.1 Mycobacterium tuberculosis isolate 3 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
+=== PZ135647.1 | PZ135647.1 Mycobacterium tuberculosis isolate 2 RNA polymerase subunit (rpoB) gene, partial cds ===
+Alignment score: 801.0 | Reverse complement used: False | Nucleotide mismatches (aligned region): 1
+RRDR covered: True
+RRDR mutations: S531L
+Known resistance mutations: S531L
+target         1128 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 GAGCTGATCCAAAACCAGATCCGGGTCGGCATGTCGCGGATGGAGCGGGTGGTCCGGGAG
+
+target         1188 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 CGGATGACCACCCAGGACGTGGAGGCGATCACACCGCAGACGTTGATCAACATCCGGCCG
+
+target         1248 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 GTGGTCGCCGCGATCAAGGAGTTCTTCGGCACCAGCCAGCTGAGCCAATTCATGGACCAG
+
+target         1308 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTCGGCGCTGGGGCCCGGCGGT
+                180 ||||||||||||||||||||||||||||||||||||||||.|||||||||||||||||||
+query           180 AACAACCCGCTGTCGGGGTTGACCCACAAGCGCCGACTGTTGGCGCTGGGGCCCGGCGGT
+
+target         1368 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 CTGTCACGTGAGCGTGCCGGGCTGGAGGTCCGCGACGTGCACCCGTCGCACTACGGCCGG
+
+target         1428 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+                300 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           300 ATGTGCCCGATCGAAACCCCTGAGGGGCCCAACATCGGTCTGATCGGCTCGCTGTCGGTG
+
+target         1488 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC 1530
+                360 ||||||||||||||||||||||||||||||||||||||||||  402
+query           360 TACGCGCGGGTCAACCCGTTCGGGTTCATCGAAACGCCGTAC  402
+
+
